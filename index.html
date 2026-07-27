@@ -3,34 +3,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta
-      name="description"
-      content="Cartographie interactive des systèmes institutionnels français et européens de résilience, par ressource et niveau territorial."
-    >
+    <meta name="description" content="Tableau interactif des systèmes institutionnels français et européens de résilience.">
     <meta name="color-scheme" content="light dark">
-    <title>Systèmes institutionnels de résilience</title>
+    <title>Tableau dynamique — systèmes institutionnels de résilience</title>
     <link rel="stylesheet" href="./assets/styles.css">
   </head>
   <body>
-    <a class="skip-link" href="#matrix-title">Aller directement au tableau</a>
-
     <header class="site-header">
       <div class="container">
         <p class="eyebrow">Partie I · Connaître et réduire nos vulnérabilités</p>
-        <h1>Systèmes institutionnels existants</h1>
-        <p class="lead">
-          Une cartographie des dispositifs mobilisables pour les ressources
-          vitales, de la commune à l’Union européenne.
-        </p>
-        <div class="header-links" aria-label="Ressources du projet">
-          <span>
-            État des dispositifs :
-            <time datetime="2026-07-26">26 juillet 2026</time>
-          </span>
-          <a href="#sources">Sources</a>
-          <a href="./data/dispositifs.json" download>Télécharger les données</a>
-          <a href="#images">Images statiques</a>
-        </div>
+        <h1>Tableau dynamique des systèmes institutionnels existants</h1>
+        <p class="lead">Sélectionnez un sigle dans la matrice pour afficher le nom complet, la catégorie et le rôle du dispositif.</p>
       </div>
     </header>
 
@@ -51,27 +34,14 @@
       <div id="kind-legend" class="kind-legend" aria-label="Types de dispositifs"></div>
 
       <section aria-labelledby="matrix-title">
-        <h2 id="matrix-title" class="sr-only">
-          Tableau des dispositifs par ressource et niveau institutionnel
-        </h2>
+        <h2 id="matrix-title" class="sr-only">Tableau des dispositifs par ressource et niveau institutionnel</h2>
         <div id="data-notes" class="data-notes"></div>
-
         <div id="load-error" class="error-message" role="alert" hidden>
-          <strong>Les données n’ont pas pu être chargées.</strong>
-          <span>
-            Si vous consultez le projet hors ligne, lancez un serveur local
-            depuis le dossier du dépôt avec
-            <code>python3 -m http.server 8000</code>, puis ouvrez
-            <code>http://localhost:8000</code>.
-          </span>
+          <strong>Le tableau n’a pas pu être généré.</strong>
         </div>
-
         <div class="table-scroller" tabindex="0" aria-label="Tableau défilable horizontalement">
           <table id="systems-table">
-            <caption>
-              Systèmes institutionnels existants, classés par ressource et
-              niveau territorial.
-            </caption>
+            <caption>Systèmes institutionnels existants, classés par ressource et niveau territorial.</caption>
             <thead id="matrix-head"></thead>
             <tbody id="matrix-body"></tbody>
           </table>
@@ -82,140 +52,11 @@
         <h2 id="acronym-title">Légende des sigles et dispositifs</h2>
         <div id="acronym-legend" class="acronym-grid"></div>
       </section>
-
-      <section id="images" class="image-section" aria-labelledby="images-title">
-        <h2 id="images-title">Versions statiques</h2>
-        <p>
-          Ces images peuvent être utilisées dans un document, une présentation
-          ou une publication renvoyant vers cette page interactive.
-        </p>
-        <div class="image-grid">
-          <a href="./images/architecture-multiechelle-resilience.png">
-            <img
-              src="./images/architecture-multiechelle-resilience.png"
-              alt="Architecture institutionnelle de résilience organisée à cinq niveaux"
-              loading="lazy"
-            >
-            <span>Architecture multi-échelle</span>
-          </a>
-          <a href="./images/ressources-vitales-systemes-existants.png">
-            <img
-              src="./images/ressources-vitales-systemes-existants.png"
-              alt="Matrice des systèmes institutionnels existants pour les ressources vitales"
-              loading="lazy"
-            >
-            <span>Ressources vitales</span>
-          </a>
-          <a href="./images/capacites-transversales-systemes-existants.png">
-            <img
-              src="./images/capacites-transversales-systemes-existants.png"
-              alt="Matrice des systèmes institutionnels existants pour les capacités transversales"
-              loading="lazy"
-            >
-            <span>Capacités transversales</span>
-          </a>
-        </div>
-      </section>
-
-      <details id="sources" class="sources-section">
-        <summary>Sources institutionnelles principales</summary>
-        <div class="sources-grid">
-          <div>
-            <h3>France — collectivités et secours</h3>
-            <ul>
-              <li>
-                <a href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000025503132/LEGISCTA000025506822/">
-                  Code de la sécurité intérieure — PCS et PICS
-                </a>
-              </li>
-              <li>
-                <a href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074220/LEGISCTA000006176682/">
-                  Code de l’environnement — DDRM et DICRIM
-                </a>
-              </li>
-              <li>
-                <a href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000025503132/LEGISCTA000025506861/">
-                  Code de la sécurité intérieure — dispositif ORSEC
-                </a>
-              </li>
-              <li>
-                <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047810572">
-                  Code général des collectivités territoriales — SDACR
-                </a>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <h3>France — stratégies et capacités</h3>
-            <ul>
-              <li>
-                <a href="https://www.sgdsn.gouv.fr/nos-missions/anticiper-et-prevenir/developper-et-structurer-la-capacite-de-resilience-de-la-nation">
-                  SGDSN — Stratégie nationale de résilience
-                </a>
-              </li>
-              <li>
-                <a href="https://www.securite-civile.interieur.gouv.fr/nous-connaitre/nos-missions/gestion-des-crises">
-                  Sécurité civile — COGIC et gestion des crises
-                </a>
-              </li>
-              <li>
-                <a href="https://www.ecologie.gouv.fr/dossiers/france-sadapte/3e-plan-national-dadaptation-changement-climatique">
-                  Ministère de la Transition écologique — PNACC-3
-                </a>
-              </li>
-              <li>
-                <a href="https://www.sgdsn.gouv.fr/viginum">
-                  SGDSN — VIGINUM
-                </a>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <h3>Union européenne</h3>
-            <ul>
-              <li>
-                <a href="https://commission.europa.eu/topics/preparedness_en">
-                  Commission européenne — Union de la préparation
-                </a>
-              </li>
-              <li>
-                <a href="https://civil-protection-humanitarian-aid.ec.europa.eu/what/civil-protection/eu-civil-protection-mechanism_en">
-                  Mécanisme de protection civile de l’Union
-                </a>
-              </li>
-              <li>
-                <a href="https://digital-strategy.ec.europa.eu/en/policies/nis2-directive">
-                  Commission européenne — directive NIS2
-                </a>
-              </li>
-              <li>
-                <a href="https://health.ec.europa.eu/health-emergency-preparedness-and-response-hera_en">
-                  Commission européenne — HERA
-                </a>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <p>
-          La liste détaillée et les précautions méthodologiques figurent dans
-          <a href="./SOURCES.md">SOURCES.md</a>.
-        </p>
-      </details>
-
-      <noscript>
-        <p class="error-message">
-          Cette visualisation nécessite JavaScript. Les données restent
-          accessibles dans <a href="./data/dispositifs.json">le fichier JSON</a>.
-        </p>
-      </noscript>
     </main>
 
     <footer class="site-footer">
       <div class="container">
-        <p>
-          Version 1.0.0 · Données au 26 juillet 2026 ·
-          <a href="./README.md">Documentation du projet</a>
-        </p>
+        <p>Version 1.0.0 · Données au 26 juillet 2026</p>
       </div>
     </footer>
 

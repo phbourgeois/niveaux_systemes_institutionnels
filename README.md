@@ -1,29 +1,40 @@
-# Systèmes institutionnels de résilience
+# Niveaux des systèmes institutionnels
 
-Cartographie interactive des principaux dispositifs français et européens
-mobilisables pour les ressources vitales, de la commune à l’Union européenne.
+Tableau interactif des principaux dispositifs français et européens de
+résilience, de la commune à l’Union européenne.
 
-**Version :** 1.0.0  
-**État des dispositifs :** 27 juillet 2026  
-**Langue :** français
+## Adresse
 
-## Méthode et périmètre
+https://phbourgeois.github.io/niveaux_systemes_institutionnels/
 
-La cartographie recense les dispositifs transversaux et les principaux
-dispositifs sectoriels. Elle ne prétend pas inventorier chaque arrêté
-préfectoral, PPR, PPI, convention d’opérateur ou déclinaison locale.
+## Structure
 
-La colonne « Région / zone » agrège quatre réalités distinctes :
+```text
+.
+├── index.html
+├── assets/
+│   ├── app.js
+│   └── styles.css
+├── data/
+│   └── dispositifs.json
+├── scripts/
+│   └── validate-data.mjs
+├── .nojekyll
+└── README.md
+```
 
-- la collectivité régionale ;
-- les services régionaux de l’État ;
-- les bassins hydrographiques ;
-- les zones de défense et de sécurité.
+`index.html` définit la page, `assets/styles.css` sa présentation,
+`assets/app.js` son comportement interactif et `data/dispositifs.json` les
+contenus de la matrice.
 
-La présence d’un dispositif dans la matrice ne signifie pas que son déploiement
-ou son niveau de maturité sont homogènes dans tous les territoires.
+## Publication avec GitHub Pages
 
-## Sécurité
+Déposer tous les éléments ci-dessus directement à la racine de la branche
+`main`, puis sélectionner **Settings → Pages → Deploy from a branch → main →
+/(root)**.
 
-Ce dépôt ne contient que des informations publiques et générales. 
+## Vérification des données
 
+```bash
+node scripts/validate-data.mjs
+```
