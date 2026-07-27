@@ -1,0 +1,873 @@
+{
+  "version": "1.0.0",
+  "asOf": "2026-07-26",
+  "locale": "fr-FR",
+  "title": "Systèmes institutionnels existants par ressource et niveau",
+  "notes": [
+    "La colonne Région / zone regroupe la collectivité régionale, les services régionaux de l’État, les bassins hydrographiques et les zones de défense.",
+    "La présence d’un dispositif ne signifie pas que son déploiement ou son niveau de maturité sont homogènes dans tous les territoires.",
+    "Un même dispositif peut soutenir plusieurs ressources."
+  ],
+  "kinds": {
+    "plan": {
+      "label": "Plan, norme ou compétence",
+      "symbol": "◆"
+    },
+    "ops": {
+      "label": "Opération, coordination ou capacité",
+      "symbol": "●"
+    },
+    "data": {
+      "label": "Expertise, information ou surveillance",
+      "symbol": "■"
+    },
+    "fund": {
+      "label": "Financement ou assurance",
+      "symbol": "▲"
+    }
+  },
+  "levels": [
+    "Commune / EPCI",
+    "Département",
+    "Région / zone",
+    "National",
+    "Union européenne"
+  ],
+  "systems": {
+    "AASC": {
+      "full": "Associations agréées de sécurité civile",
+      "role": "Renfort associatif pour les secours, l’assistance aux populations, l’hébergement et la logistique.",
+      "kind": "ops"
+    },
+    "Agences de l’eau": {
+      "full": "Agences de l’eau",
+      "role": "Expertise et financement de la gestion de l’eau, de l’adaptation et de la prévention des inondations à l’échelle des bassins.",
+      "kind": "fund"
+    },
+    "ANSSI": {
+      "full": "Agence nationale de la sécurité des systèmes d’information",
+      "role": "Autorité nationale de cybersécurité, de prévention, de réglementation et d’assistance aux victimes d’incidents majeurs.",
+      "kind": "ops"
+    },
+    "ARS": {
+      "full": "Agence régionale de santé",
+      "role": "Pilote territorial de la préparation sanitaire et de la mobilisation coordonnée du système de santé.",
+      "kind": "ops"
+    },
+    "BdT": {
+      "full": "Banque des Territoires",
+      "role": "Financement et ingénierie pour les investissements des collectivités et des opérateurs territoriaux.",
+      "kind": "fund"
+    },
+    "CatNat / CCR": {
+      "full": "Régime des catastrophes naturelles / Caisse centrale de réassurance",
+      "role": "Indemnisation assurantielle des catastrophes naturelles et réassurance bénéficiant de la garantie de l’État.",
+      "kind": "fund"
+    },
+    "CCAS / CIAS": {
+      "full": "Centre communal / intercommunal d’action sociale",
+      "role": "Repérage et accompagnement des personnes vulnérables, aide sociale de proximité et soutien pendant les crises.",
+      "kind": "ops"
+    },
+    "CEMS": {
+      "full": "Copernicus Emergency Management Service",
+      "role": "Cartographie rapide, alerte et information géospatiale européenne pour les catastrophes.",
+      "kind": "data"
+    },
+    "CER": {
+      "full": "Directive sur la résilience des entités critiques",
+      "role": "Cadre européen tous risques imposant évaluation, mesures de résilience et notification d’incidents aux entités critiques.",
+      "kind": "plan"
+    },
+    "CERT-FR": {
+      "full": "Centre gouvernemental de veille, d’alerte et de réponse aux attaques informatiques",
+      "role": "Veille, alerte et réponse opérationnelle aux incidents cyber majeurs en France.",
+      "kind": "ops"
+    },
+    "CIC": {
+      "full": "Cellule interministérielle de crise",
+      "role": "Structure gouvernementale de conduite et de coordination des crises nationales majeures.",
+      "kind": "ops"
+    },
+    "COD": {
+      "full": "Centre opérationnel départemental",
+      "role": "Centre de commandement activé par le préfet pour coordonner les acteurs et moyens départementaux.",
+      "kind": "ops"
+    },
+    "COGIC": {
+      "full": "Centre opérationnel de gestion interministérielle des crises",
+      "role": "Veille permanente et coordination nationale des moyens de sécurité civile.",
+      "kind": "ops"
+    },
+    "CORRUSS": {
+      "full": "Centre opérationnel de régulation et de réponse aux urgences sanitaires et sociales",
+      "role": "Veille et coordination nationale du ministère de la Santé pour les alertes sanitaires et sociales.",
+      "kind": "ops"
+    },
+    "COTRRiM": {
+      "full": "Contrat territorial de réponse aux risques et aux effets des menaces",
+      "role": "Outil territorial de recensement des risques, des effets possibles et des capacités mobilisables.",
+      "kind": "data"
+    },
+    "COZ": {
+      "full": "Centre opérationnel de zone",
+      "role": "Coordination des renforts et des opérations dépassant les capacités d’un département.",
+      "kind": "ops"
+    },
+    "CPER": {
+      "full": "Contrat de plan État-Région",
+      "role": "Programmation conjointe d’investissements structurants entre l’État et la Région.",
+      "kind": "fund"
+    },
+    "CPSSP": {
+      "full": "Comité professionnel des stocks stratégiques pétroliers",
+      "role": "Organisation d’une part des obligations françaises de stocks pétroliers stratégiques.",
+      "kind": "ops"
+    },
+    "CRMA": {
+      "full": "Critical Raw Materials Act — règlement européen sur les matières premières critiques",
+      "role": "Cadre européen de diversification, de suivi des risques, de recyclage et de sécurisation des matières premières critiques.",
+      "kind": "plan"
+    },
+    "DDRM": {
+      "full": "Dossier départemental sur les risques majeurs",
+      "role": "Document préfectoral recensant les risques majeurs et les communes exposées dans le département.",
+      "kind": "data"
+    },
+    "DETR / DSIL": {
+      "full": "Dotation d’équipement des territoires ruraux / Dotation de soutien à l’investissement local",
+      "role": "Subventions de l’État aux investissements des communes et intercommunalités.",
+      "kind": "fund"
+    },
+    "DICRIM": {
+      "full": "Document d’information communal sur les risques majeurs",
+      "role": "Information locale de la population sur les risques, les mesures de prévention et les consignes de sauvegarde.",
+      "kind": "data"
+    },
+    "DORA": {
+      "full": "Digital Operational Resilience Act",
+      "role": "Règlement européen sur la résilience opérationnelle numérique du secteur financier.",
+      "kind": "plan"
+    },
+    "DRAAF": {
+      "full": "Direction régionale de l’alimentation, de l’agriculture et de la forêt",
+      "role": "Service régional de l’État chargé notamment de l’agriculture, de l’alimentation, de la forêt et de la sécurité alimentaire.",
+      "kind": "ops"
+    },
+    "DREAL": {
+      "full": "Direction régionale de l’environnement, de l’aménagement et du logement",
+      "role": "Expertise et mise en œuvre régionale des politiques de risques, d’énergie, d’environnement et d’aménagement.",
+      "kind": "data"
+    },
+    "ECDC": {
+      "full": "Centre européen de prévention et de contrôle des maladies",
+      "role": "Surveillance, évaluation des risques et expertise européennes sur les maladies transmissibles.",
+      "kind": "data"
+    },
+    "ECPP": {
+      "full": "European Civil Protection Pool — réserve européenne de protection civile",
+      "role": "Capacités nationales préengagées pour les interventions européennes de protection civile.",
+      "kind": "ops"
+    },
+    "EMA": {
+      "full": "Agence européenne des médicaments",
+      "role": "Évaluation et surveillance des médicaments, avec des fonctions renforcées lors des urgences sanitaires.",
+      "kind": "data"
+    },
+    "EMIZDS": {
+      "full": "État-major interministériel de zone de défense et de sécurité",
+      "role": "Préparation zonale, coordination interministérielle et mobilisation de renforts interdépartementaux.",
+      "kind": "ops"
+    },
+    "ENISA": {
+      "full": "Agence de l’Union européenne pour la cybersécurité",
+      "role": "Expertise, coopération et soutien aux États membres pour renforcer la cybersécurité européenne.",
+      "kind": "data"
+    },
+    "ERCC": {
+      "full": "Emergency Response Coordination Centre — Centre de coordination de la réaction d’urgence",
+      "role": "Centre européen fonctionnant en permanence pour coordonner l’assistance de protection civile.",
+      "kind": "ops"
+    },
+    "EU-CyCLONe": {
+      "full": "European Cyber Crises Liaison Organisation Network",
+      "role": "Réseau européen de coordination politique et opérationnelle des crises cyber de grande ampleur.",
+      "kind": "ops"
+    },
+    "EUCRA": {
+      "full": "European Climate Risk Assessment — Évaluation européenne des risques climatiques",
+      "role": "Évaluation européenne des risques climatiques menaçant les territoires, les infrastructures, l’économie et la santé.",
+      "kind": "data"
+    },
+    "FEDER": {
+      "full": "Fonds européen de développement régional",
+      "role": "Financement européen d’investissements régionaux, notamment climatiques, énergétiques et territoriaux.",
+      "kind": "fund"
+    },
+    "Fonds vert": {
+      "full": "Fonds d’accélération de la transition écologique dans les territoires",
+      "role": "Soutien national aux investissements locaux de transition, d’adaptation et de prévention.",
+      "kind": "fund"
+    },
+    "FPRNM": {
+      "full": "Fonds de prévention des risques naturels majeurs, dit Fonds Barnier",
+      "role": "Financement d’études, travaux, acquisitions et mesures de prévention des risques naturels.",
+      "kind": "fund"
+    },
+    "FR-Alert": {
+      "full": "Dispositif national d’alerte par téléphonie mobile",
+      "role": "Diffusion géolocalisée d’instructions et d’informations aux téléphones présents dans une zone de danger.",
+      "kind": "ops"
+    },
+    "France 2030": {
+      "full": "Plan d’investissement France 2030",
+      "role": "Financement national de capacités technologiques, industrielles, énergétiques et sanitaires stratégiques.",
+      "kind": "fund"
+    },
+    "FranceAgriMer": {
+      "full": "Établissement national des produits de l’agriculture et de la mer",
+      "role": "Observation des marchés, expertise des filières et mise en œuvre de soutiens aux secteurs agricoles et alimentaires.",
+      "kind": "data"
+    },
+    "FSE+": {
+      "full": "Fonds social européen plus",
+      "role": "Financement européen de l’emploi, des compétences, de l’inclusion et de la capacité sociale.",
+      "kind": "fund"
+    },
+    "FSUE": {
+      "full": "Fonds de solidarité de l’Union européenne",
+      "role": "Aide financière aux États et régions frappés par une catastrophe naturelle majeure.",
+      "kind": "fund"
+    },
+    "FTJ": {
+      "full": "Fonds pour une transition juste",
+      "role": "Soutien européen aux territoires les plus affectés par la transition vers la neutralité climatique.",
+      "kind": "fund"
+    },
+    "GEMAPI": {
+      "full": "Gestion des milieux aquatiques et prévention des inondations",
+      "role": "Compétence intercommunale couvrant les cours d’eau, zones humides et ouvrages de protection contre les inondations.",
+      "kind": "plan"
+    },
+    "Géorisques": {
+      "full": "Portail national Géorisques",
+      "role": "Accès public aux données et cartes françaises sur les risques naturels et technologiques.",
+      "kind": "data"
+    },
+    "HERA": {
+      "full": "Autorité européenne de préparation et de réaction en cas d’urgence sanitaire",
+      "role": "Anticipation, achats conjoints, constitution de stocks et mobilisation de contre-mesures médicales.",
+      "kind": "ops"
+    },
+    "IMERA": {
+      "full": "Internal Market Emergency and Resilience Act",
+      "role": "Règlement européen protégeant le fonctionnement du marché intérieur et la disponibilité de biens et services critiques en crise.",
+      "kind": "plan"
+    },
+    "Interreg": {
+      "full": "Coopération territoriale européenne",
+      "role": "Financement de projets entre régions frontalières, transnationales et interrégionales.",
+      "kind": "fund"
+    },
+    "InvestEU": {
+      "full": "Programme européen InvestEU",
+      "role": "Garanties et financements européens pour les investissements stratégiques et durables.",
+      "kind": "fund"
+    },
+    "LIFE": {
+      "full": "Programme européen pour l’environnement et l’action climatique",
+      "role": "Financement de projets d’environnement, d’adaptation climatique et de transition énergétique.",
+      "kind": "fund"
+    },
+    "MDPH": {
+      "full": "Maison départementale des personnes handicapées",
+      "role": "Accueil, évaluation et accompagnement des personnes handicapées, essentielles au ciblage inclusif de la préparation.",
+      "kind": "ops"
+    },
+    "NIS2": {
+      "full": "Directive européenne concernant des mesures destinées à assurer un niveau élevé commun de cybersécurité",
+      "role": "Obligations de gouvernance, de gestion des risques et de notification des incidents dans les secteurs essentiels et importants.",
+      "kind": "plan"
+    },
+    "OIV / PIV": {
+      "full": "Opérateur d’importance vitale / Point d’importance vitale",
+      "role": "Dispositif français de protection des opérateurs et installations indispensables à la survie de la Nation.",
+      "kind": "plan"
+    },
+    "ONRN": {
+      "full": "Observatoire national des risques naturels",
+      "role": "Partage d’indicateurs, de données et de connaissances sur les risques naturels et leurs dommages.",
+      "kind": "data"
+    },
+    "ORSEC-D": {
+      "full": "Organisation de la réponse de sécurité civile — dispositif départemental",
+      "role": "Plan préfectoral organisant les secours et l’emploi des moyens publics et privés dans le département.",
+      "kind": "plan"
+    },
+    "ORSEC-Z": {
+      "full": "Organisation de la réponse de sécurité civile — dispositif zonal",
+      "role": "Organisation des renforts et de la réponse lorsque plusieurs départements sont touchés ou dépassés.",
+      "kind": "plan"
+    },
+    "ORSAN": {
+      "full": "Organisation de la réponse du système de santé en situations sanitaires exceptionnelles",
+      "role": "Planification régionale de la mobilisation coordonnée des établissements, professionnels et moyens de santé.",
+      "kind": "plan"
+    },
+    "PAPI": {
+      "full": "Programme d’actions de prévention des inondations",
+      "role": "Programme partenarial territorial de réduction du risque d’inondation.",
+      "kind": "plan"
+    },
+    "PAT": {
+      "full": "Projet alimentaire territorial",
+      "role": "Coordination locale des acteurs de l’alimentation, de l’agriculture et des circuits d’approvisionnement.",
+      "kind": "plan"
+    },
+    "PCA": {
+      "full": "Plan de continuité d’activité",
+      "role": "Organisation permettant à une administration ou un opérateur de maintenir ses fonctions prioritaires lors d’une perturbation.",
+      "kind": "plan"
+    },
+    "PCAET": {
+      "full": "Plan climat-air-énergie territorial",
+      "role": "Plan intercommunal d’atténuation, d’adaptation climatique, de qualité de l’air et de politique énergétique.",
+      "kind": "plan"
+    },
+    "PCS": {
+      "full": "Plan communal de sauvegarde",
+      "role": "Organisation communale de l’alerte, de la protection, de l’assistance et du soutien à la population.",
+      "kind": "plan"
+    },
+    "PDPFCI": {
+      "full": "Plan départemental de protection des forêts contre les incendies",
+      "role": "Programmation départementale de la prévention et de la lutte contre les incendies de forêt.",
+      "kind": "plan"
+    },
+    "PGSSE": {
+      "full": "Plan de gestion de la sécurité sanitaire des eaux",
+      "role": "Évaluation et maîtrise préventive des risques affectant le captage, la production et la distribution d’eau potable.",
+      "kind": "plan"
+    },
+    "PGRI": {
+      "full": "Plan de gestion des risques d’inondation",
+      "role": "Cadre stratégique établi à l’échelle d’un bassin hydrographique pour réduire les conséquences des inondations.",
+      "kind": "plan"
+    },
+    "PICS": {
+      "full": "Plan intercommunal de sauvegarde",
+      "role": "Mutualisation des capacités communales et organisation de la continuité des compétences intercommunales.",
+      "kind": "plan"
+    },
+    "PLU(i)": {
+      "full": "Plan local d’urbanisme, communal ou intercommunal",
+      "role": "Document réglementant l’usage des sols et intégrant les servitudes et contraintes liées aux risques.",
+      "kind": "plan"
+    },
+    "PNACC-3": {
+      "full": "Troisième Plan national d’adaptation au changement climatique",
+      "role": "Cadre national d’adaptation des territoires, infrastructures, activités et populations au climat futur.",
+      "kind": "plan"
+    },
+    "PPR": {
+      "full": "Plan de prévention des risques",
+      "role": "Document élaboré par l’État réglementant l’occupation et l’utilisation des sols exposés.",
+      "kind": "plan"
+    },
+    "PPRI": {
+      "full": "Plan de prévention du risque inondation",
+      "role": "Réglementation de l’urbanisation et des usages dans les zones exposées aux inondations.",
+      "kind": "plan"
+    },
+    "PPRN / PPRI / PPRT": {
+      "full": "Plans de prévention des risques naturels / d’inondation / technologiques",
+      "role": "Servitudes et prescriptions de prévention encadrant l’aménagement des zones exposées.",
+      "kind": "plan"
+    },
+    "Plans blanc / bleu": {
+      "full": "Plan blanc hospitalier / Plan bleu des établissements médico-sociaux",
+      "role": "Organisation interne des établissements sanitaires et médico-sociaux en situation exceptionnelle.",
+      "kind": "plan"
+    },
+    "RCSC": {
+      "full": "Réserve communale de sécurité civile",
+      "role": "Volontaires placés sous l’autorité du maire pour la préparation, le soutien logistique et l’assistance aux populations.",
+      "kind": "ops"
+    },
+    "Registre vuln.": {
+      "full": "Registre communal des personnes vulnérables",
+      "role": "Données recueillies pour contacter et assister les personnes fragiles lors des alertes et urgences.",
+      "kind": "data"
+    },
+    "rescEU": {
+      "full": "Réserve européenne rescEU",
+      "role": "Capacités stratégiques européennes de dernier recours : avions, équipements médicaux, abris, énergie et autres moyens.",
+      "kind": "ops"
+    },
+    "Routes dép.": {
+      "full": "Réseau et services des routes départementales",
+      "role": "Équipes, engins, ouvrages et itinéraires relevant du Département, mobilisables pour la continuité territoriale.",
+      "kind": "ops"
+    },
+    "RNS": {
+      "full": "Revue nationale stratégique",
+      "role": "Document d’orientation stratégique de la France en matière de défense, de sécurité et de résilience nationale.",
+      "kind": "plan"
+    },
+    "RS": {
+      "full": "Réserve sanitaire",
+      "role": "Professionnels mobilisables par l’État pour renforcer le système de santé lors d’une situation exceptionnelle.",
+      "kind": "ops"
+    },
+    "RTE": {
+      "full": "Réseau de transport d’électricité",
+      "role": "Gestionnaire du réseau électrique à haute et très haute tension et garant de l’équilibre du système électrique.",
+      "kind": "ops"
+    },
+    "RTE-T": {
+      "full": "Réseau transeuropéen de transport",
+      "role": "Cadre européen de planification et de financement des grands corridors de transport interconnectés.",
+      "kind": "plan"
+    },
+    "SAIV": {
+      "full": "Sécurité des activités d’importance vitale",
+      "role": "Cadre national de protection et de continuité des activités indispensables à la Nation.",
+      "kind": "plan"
+    },
+    "SAMU / SMUR": {
+      "full": "Service d’aide médicale urgente / Structure mobile d’urgence et de réanimation",
+      "role": "Régulation médicale et intervention préhospitalière d’urgence.",
+      "kind": "ops"
+    },
+    "SCHAPI": {
+      "full": "Service central d’hydrométéorologie et d’appui à la prévision des inondations",
+      "role": "Pilotage national de la vigilance et de la prévision des crues.",
+      "kind": "data"
+    },
+    "SDACR": {
+      "full": "Schéma départemental d’analyse et de couverture des risques",
+      "role": "Inventaire des risques et définition des objectifs de couverture opérationnelle du service d’incendie et de secours.",
+      "kind": "plan"
+    },
+    "SDAGE": {
+      "full": "Schéma directeur d’aménagement et de gestion des eaux",
+      "role": "Planification de la politique de l’eau à l’échelle du bassin hydrographique.",
+      "kind": "plan"
+    },
+    "SDIS / SIS": {
+      "full": "Service départemental d’incendie et de secours / Service d’incendie et de secours",
+      "role": "Prévention, protection et lutte contre les incendies, accidents, sinistres et catastrophes.",
+      "kind": "ops"
+    },
+    "SNGRI": {
+      "full": "Stratégie nationale de gestion des risques d’inondation",
+      "role": "Cadre national de prévention et de réduction des conséquences des inondations.",
+      "kind": "plan"
+    },
+    "SNR": {
+      "full": "Stratégie nationale de résilience",
+      "role": "Orientation interministérielle destinée à renforcer la continuité de la Nation et la préparation de la société.",
+      "kind": "plan"
+    },
+    "SpF": {
+      "full": "Santé publique France",
+      "role": "Surveillance épidémiologique, prévention, expertise, gestion de la Réserve sanitaire et de stocks stratégiques de santé.",
+      "kind": "data"
+    },
+    "SRADDET": {
+      "full": "Schéma régional d’aménagement, de développement durable et d’égalité des territoires",
+      "role": "Planification régionale de l’aménagement, des transports, de l’énergie, du climat, de la biodiversité et des déchets.",
+      "kind": "plan"
+    },
+    "SRDEII": {
+      "full": "Schéma régional de développement économique, d’innovation et d’internationalisation",
+      "role": "Cadre régional de soutien aux entreprises, aux filières et à la transformation économique.",
+      "kind": "plan"
+    },
+    "Stocks UE": {
+      "full": "Stratégie européenne de constitution de stocks",
+      "role": "Cadre européen de coordination des stocks de biens essentiels et des capacités de production et d’approvisionnement.",
+      "kind": "plan"
+    },
+    "TER": {
+      "full": "Transport express régional",
+      "role": "Service ferroviaire régional dont la Région organise l’offre et finance une part importante.",
+      "kind": "ops"
+    },
+    "TRACC": {
+      "full": "Trajectoire de réchauffement de référence pour l’adaptation au changement climatique",
+      "role": "Référence climatique commune pour dimensionner les politiques et investissements d’adaptation en France.",
+      "kind": "data"
+    },
+    "UCPM": {
+      "full": "Union Civil Protection Mechanism — Mécanisme de protection civile de l’Union",
+      "role": "Cadre européen de prévention, préparation et assistance mutuelle en cas de catastrophe.",
+      "kind": "ops"
+    },
+    "UIISC": {
+      "full": "Unité d’instruction et d’intervention de la sécurité civile",
+      "role": "Formation militaire de sécurité civile spécialisée dans les catastrophes et renforts nationaux ou internationaux.",
+      "kind": "ops"
+    },
+    "Vigicrues": {
+      "full": "Service national d’information sur le risque de crues",
+      "role": "Publication de la vigilance, des observations et des prévisions de crues.",
+      "kind": "data"
+    },
+    "VIGINUM": {
+      "full": "Service de vigilance et de protection contre les ingérences numériques étrangères",
+      "role": "Détection et caractérisation des opérations numériques étrangères visant le débat public français.",
+      "kind": "data"
+    },
+    "WRS": {
+      "full": "European Water Resilience Strategy — Stratégie européenne de résilience de l’eau",
+      "role": "Cadre européen pour la sécurité hydrique, l’efficacité de l’eau et la résilience des systèmes hydriques.",
+      "kind": "plan"
+    }
+  },
+  "matrix": [
+    {
+      "resource": "Risques et alerte",
+      "cells": [
+        [
+          "DICRIM",
+          "PCS",
+          "PICS"
+        ],
+        [
+          "DDRM",
+          "COD",
+          "COTRRiM"
+        ],
+        [
+          "ORSEC-Z",
+          "COZ"
+        ],
+        [
+          "COGIC",
+          "CIC",
+          "Géorisques",
+          "ONRN",
+          "FR-Alert"
+        ],
+        [
+          "CEMS",
+          "ERCC",
+          "EUCRA"
+        ]
+      ]
+    },
+    {
+      "resource": "Eau et inondations",
+      "cells": [
+        [
+          "GEMAPI",
+          "PAPI",
+          "PGSSE"
+        ],
+        [
+          "ORSEC-D",
+          "SDACR",
+          "PPRI"
+        ],
+        [
+          "SDAGE",
+          "PGRI",
+          "Agences de l’eau"
+        ],
+        [
+          "SNGRI",
+          "SCHAPI",
+          "Vigicrues"
+        ],
+        [
+          "WRS",
+          "CEMS",
+          "UCPM"
+        ]
+      ]
+    },
+    {
+      "resource": "Énergie",
+      "cells": [
+        [
+          "PCAET",
+          "PICS",
+          "PCA"
+        ],
+        [
+          "ORSEC-D",
+          "COTRRiM"
+        ],
+        [
+          "SRADDET",
+          "DREAL",
+          "CPER"
+        ],
+        [
+          "SAIV",
+          "OIV / PIV",
+          "CPSSP",
+          "RTE"
+        ],
+        [
+          "CRMA",
+          "IMERA",
+          "rescEU"
+        ]
+      ]
+    },
+    {
+      "resource": "Santé",
+      "cells": [
+        [
+          "CCAS / CIAS",
+          "Registre vuln.",
+          "PGSSE"
+        ],
+        [
+          "SAMU / SMUR",
+          "SDIS / SIS",
+          "Plans blanc / bleu"
+        ],
+        [
+          "ARS",
+          "ORSAN"
+        ],
+        [
+          "CORRUSS",
+          "SpF",
+          "RS"
+        ],
+        [
+          "HERA",
+          "ECDC",
+          "EMA",
+          "rescEU"
+        ]
+      ]
+    },
+    {
+      "resource": "Alimentation et logistique",
+      "cells": [
+        [
+          "PAT",
+          "PICS",
+          "PCA"
+        ],
+        [
+          "ORSEC-D",
+          "COTRRiM",
+          "Routes dép."
+        ],
+        [
+          "SRDEII",
+          "DRAAF",
+          "SRADDET"
+        ],
+        [
+          "FranceAgriMer",
+          "SAIV",
+          "COGIC"
+        ],
+        [
+          "IMERA",
+          "CRMA",
+          "Stocks UE"
+        ]
+      ]
+    },
+    {
+      "resource": "Numérique et information",
+      "cells": [
+        [
+          "PCA",
+          "PICS",
+          "DICRIM"
+        ],
+        [
+          "COD",
+          "FR-Alert",
+          "ORSEC-D"
+        ],
+        [
+          "ORSEC-Z",
+          "COZ",
+          "EMIZDS"
+        ],
+        [
+          "ANSSI",
+          "CERT-FR",
+          "VIGINUM",
+          "FR-Alert"
+        ],
+        [
+          "NIS2",
+          "ENISA",
+          "EU-CyCLONe"
+        ]
+      ]
+    },
+    {
+      "resource": "Transports et infrastructures",
+      "cells": [
+        [
+          "PLU(i)",
+          "PICS",
+          "PCA"
+        ],
+        [
+          "ORSEC-D",
+          "SDACR",
+          "Routes dép."
+        ],
+        [
+          "SRADDET",
+          "CPER",
+          "TER"
+        ],
+        [
+          "SAIV",
+          "OIV / PIV",
+          "COGIC"
+        ],
+        [
+          "IMERA",
+          "RTE-T",
+          "UCPM",
+          "ERCC"
+        ]
+      ]
+    },
+    {
+      "resource": "Secours et populations",
+      "cells": [
+        [
+          "PCS",
+          "PICS",
+          "RCSC",
+          "CCAS / CIAS"
+        ],
+        [
+          "SDIS / SIS",
+          "AASC",
+          "COD",
+          "MDPH"
+        ],
+        [
+          "ORSAN",
+          "EMIZDS",
+          "ORSEC-Z"
+        ],
+        [
+          "UIISC",
+          "RS",
+          "AASC",
+          "FR-Alert"
+        ],
+        [
+          "UCPM",
+          "ECPP",
+          "rescEU",
+          "ERCC"
+        ]
+      ]
+    },
+    {
+      "resource": "Climat et aménagement",
+      "cells": [
+        [
+          "PPRN / PPRI / PPRT",
+          "PLU(i)",
+          "PCAET"
+        ],
+        [
+          "DDRM",
+          "PDPFCI",
+          "PPR"
+        ],
+        [
+          "SRADDET",
+          "PGRI",
+          "SDAGE"
+        ],
+        [
+          "PNACC-3",
+          "TRACC",
+          "SNGRI"
+        ],
+        [
+          "EUCRA",
+          "WRS",
+          "LIFE"
+        ]
+      ]
+    },
+    {
+      "resource": "Économie et continuité",
+      "cells": [
+        [
+          "PCA",
+          "PCAET",
+          "PICS"
+        ],
+        [
+          "COTRRiM",
+          "ORSEC-D"
+        ],
+        [
+          "SRDEII",
+          "CPER",
+          "FEDER"
+        ],
+        [
+          "SNR",
+          "RNS",
+          "SAIV",
+          "France 2030"
+        ],
+        [
+          "CER",
+          "DORA",
+          "IMERA",
+          "CRMA"
+        ]
+      ]
+    },
+    {
+      "resource": "Financement et assurance",
+      "cells": [
+        [
+          "FPRNM",
+          "Fonds vert",
+          "DETR / DSIL"
+        ],
+        [
+          "FPRNM",
+          "Fonds vert",
+          "SDIS / SIS"
+        ],
+        [
+          "CPER",
+          "FEDER",
+          "FSE+",
+          "FTJ",
+          "Interreg"
+        ],
+        [
+          "FPRNM",
+          "CatNat / CCR",
+          "France 2030",
+          "BdT"
+        ],
+        [
+          "FEDER",
+          "FSUE",
+          "LIFE",
+          "InvestEU",
+          "UCPM"
+        ]
+      ]
+    }
+  ]
+}
